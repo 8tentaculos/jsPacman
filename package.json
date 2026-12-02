@@ -37,7 +37,7 @@
         "jsdom": "31.0.1",
         "jsdom-global": "3.0.2",
         "mocha": "12.0.3",
-        "rasti": "5.0.0-alpha.7",
+        "rasti": "5.0.0",
         "sirv": "3.0.2",
         "terser": "5.51.4"
     }
