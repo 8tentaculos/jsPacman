@@ -1,7 +1,7 @@
 {
     "name": "jsPacman",
     "version": "0.3.2",
-    "description": "JavaScript DOM based remake of the classic Ms. Pac-Man game",
+    "description": "A DOM-based JavaScript remake of the classic Ms. Pac-Man game",
     "type": "module",
     "main": "dist/index.html",
     "scripts": {
