@@ -1,7 +1,7 @@
 {
     "name": "jsPacman",
     "version": "0.3.2",
-    "description": "JavaScript DOM based remake of the classic Ms. Pac-Man game",
+    "description": "A DOM-based JavaScript remake of the classic Ms. Pac-Man game",
     "type": "module",
     "main": "dist/index.html",
     "scripts": {
@@ -37,7 +37,7 @@
         "jsdom": "31.0.1",
         "jsdom-global": "3.0.2",
         "mocha": "12.0.3",
-        "rasti": "5.0.0",
+        "rasti": "5.0.1",
         "sirv": "3.0.2",
         "terser": "5.51.4"
     }

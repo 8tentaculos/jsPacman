@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated the package description
+- Updated rasti to 5.0.1
+
 ## [0.3.2] - 2026-12-02
 
 ### Changed
