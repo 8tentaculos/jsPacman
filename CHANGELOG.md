@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-11
+
 ### Changed
 
 - Updated the package description
@@ -128,7 +130,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Initial GitHub release. The project originated in 2014 and was previously hosted on Bitbucket. This tag marks the state of the codebase at the time of migration.
 
-[unreleased]: https://github.com/8tentaculos/jsPacman/compare/v0.3.2...HEAD
+[unreleased]: https://github.com/8tentaculos/jsPacman/compare/v0.3.3...HEAD
+[0.3.3]: https://github.com/8tentaculos/jsPacman/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/8tentaculos/jsPacman/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/8tentaculos/jsPacman/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/8tentaculos/jsPacman/compare/v0.2.5...v0.3.0
